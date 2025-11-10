@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:56532/smartpromo
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+
+app:
+  rules:
+    lift-threshold: 1.5
+    ewma-alpha: 0.3
+    z-threshold-drop: -1.5
+    habit:
+      min-purchases: 3
+      window-start-hour: 18
+      window-end-hour: 22
+server:
+  port: 8099
+
